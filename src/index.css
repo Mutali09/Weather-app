@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-blue-50 to-blue-100 min-h-screen;
+  }
+}
+
+@layer components {
+  .weather-card {
+    @apply bg-white/80 backdrop-blur-sm rounded-xl shadow-lg border border-white/20;
+  }
+  
+  .weather-button {
+    @apply bg-weather-primary hover:bg-weather-secondary text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .weather-input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-weather-primary focus:border-transparent;
+  }
+}
